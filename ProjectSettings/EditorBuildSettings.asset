@@ -6,14 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/SEP490/Gameplay/Training/Scenes/Scene.MainMenu.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
     path: Assets/SEP490/Gameplay/Authentication/Scenes/Scene.Auth.unity
     guid: f3d7f9d0080172b4f90360cd0c8503a3
   - enabled: 1
     path: Assets/SEP490/Gameplay/GameSessions/MainTitle/Scenes/Scene.Title.unity
     guid: bd86fb152b8391a42be0dda5ebbb8a64
+  - enabled: 1
+    path: Assets/SEP490/Gameplay/Training/Scenes/Scene.MainMenu.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/SEP490/Gameplay/Battle/Combat/Scenes/Scene.Combat.unity
     guid: fa505351c0642784893a81ac4c8ee45c
@@ -26,6 +26,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/SEP490/Gameplay/Battle/Cards/Scenes/Scene.Deck.unity
     guid: 1cdf7cb5162b40640b210640a84734e0
+  - enabled: 1
+    path: Assets/SEP490/Gameplay/Graduation/Scenes/Scene.Graduation.unity
+    guid: a63b33f95bb5ad241bd1695613c4b6eb
+  - enabled: 1
+    path: Assets/SEP490/Gameplay/Graduation/Scenes/Scene.HallOfFame.unity
+    guid: b64c9510aa440d84eb20b70d52677f5a
+  - enabled: 1
+    path: Assets/SEP490/Gameplay/GameSessions/CutScene/Scene.Cutscene.unity
+    guid: dceaf68dd786d8342b8402bf1fc50d24
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
